@@ -78,7 +78,7 @@ print("...")
 pprint(log_table[-10:])
 end = perf_counter()
 print(f"\nElapsed time {end - start} seconds.")
-print(f"Estimated time: {est_time * 60} seconds")
+print(f"Estimated time: {est_time * 60} minutes")
 
 
 ##--------------------
